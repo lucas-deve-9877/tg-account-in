@@ -3,11 +3,11 @@
 <p align="center"><b>👇 三个按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://gg.tangping.icu/products/99pifa-tg-153?utm_source=github&utm_medium=repo&utm_campaign=tg-in"><img src="assets/in_buy.png" alt="印度 TG 号 ¥10.9 起" height="64"></a>
+  <a href="https://nbid666.com/products/99pifa-tg-153?utm_source=github&utm_medium=repo&utm_campaign=tg-in"><img src="assets/in_buy.png" alt="印度 TG 号 ¥10.9 起" height="64"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-in"><img src="assets/in_all.png" alt="全部 TG 号" height="64"></a>
+  <a href="https://nbid666.com/categories/telegram?utm_source=github&utm_medium=repo&utm_campaign=tg-in"><img src="assets/in_all.png" alt="全部 TG 号" height="64"></a>
   <br><br>
-  <a href="https://gg.tangping.icu/blog/tg-account-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tg-in"><img src="assets/in_guide.png" alt="TG 购买指南" height="64"></a>
+  <a href="https://nbid666.com/blog/tg-account-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=tg-in"><img src="assets/in_guide.png" alt="TG 购买指南" height="64"></a>
 </p>
 
 <p align="center"><b>① 印度 TG 号</b> ¥10.9 起 ｜ <b>② 全部 TG 号</b> 各国价格 ｜ <b>③ 购买指南</b> 国家/号龄/避坑</p>
@@ -22,7 +22,7 @@
 <tr><th>规格</th><th>价格参考</th><th>适合</th></tr>
 <tr><td>2~12 个月</td><td><b>¥10.9</b></td><td>短期到中期使用</td></tr>
 </table>
-<p>号龄、库存会变，以商品页实时价为准：<a href="https://gg.tangping.icu/products/99pifa-tg-153?utm_source=github&utm_medium=repo&utm_campaign=tg-in">印度 TG 号商品页</a>。</p>
+<p>号龄、库存会变，以商品页实时价为准：<a href="https://nbid666.com/products/99pifa-tg-153?utm_source=github&utm_medium=repo&utm_campaign=tg-in">印度 TG 号商品页</a>。</p>
 
 <h2>印度号怎么选</h2>
 <p>要便宜、只登一次：<a href="https://github.com/lucas-deve-9877/tg-account-id">印尼 +62 号</a>（¥5.9 起）。</p>
@@ -42,7 +42,7 @@
 <p><b>Q：印度号能登录网页版吗？</b><br>能，首次登录需要手机验证码。</p>
 <p><b>Q：印度号是纯新号吗？</b><br>目前主要是 2~12 个月的号；具体看商品页规格。</p>
 <p><b>Q：会被封吗？</b><br>任何号都有风险；新号 + 群发/异常 IP 最容易封。</p>
-<p><b>Q：在哪买？</b><br><b>gg.tangping.icu</b>，TG 账号分类里找印度。</p>
+<p><b>Q：在哪买？</b><br><b>nbid666.com</b>，TG 账号分类里找印度。</p>
 
 ---
 
